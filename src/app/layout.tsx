@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Degu IO Boilerplate",
-  description: "Next.js with Biome, Lefthook and TailwindCSS/Shadcn UI",
+  title: "Walk & Map - Immersive Walking Experience",
+  description:
+    "Experience immersive walking videos with live route tracking and interactive maps",
 };
 
 export const viewport: Viewport = {
